@@ -1,0 +1,81 @@
+@font-face {
+    font-family: 'vazir';
+    src: url(../font/vazir-font-v16.1.0/Vazir-Light.ttf);
+}
+body{
+    font-family: 'vazir';
+}
+@media (min-width:0) {
+    .add{
+        left: 25%;
+        top: -75%;
+        background-color: white;
+        z-index: 3;
+    }
+    .add2{
+        animation: come 2s forwards;
+    }
+    .add3{
+        animation: go 2s forwards;
+    }
+}
+@keyframes come {
+    from{
+        left: 25%;
+        top: -75%;
+        background-color: white;
+        z-index: 3;
+    }
+    to{
+        left: 25%;
+        top: 20%; 
+        background-color: white;
+        z-index: 3; 
+    }
+    
+}
+@keyframes go {
+    from{
+        left: 25%;
+        top: 20%;
+        background-color: white;
+        z-index: 3;        
+    }
+    to{
+        left: 25%;
+        top: -75%;  
+        background-color: white;
+        z-index: 3;        
+    }
+    
+}
+#head{
+    background-color: #e5d4ef;
+}
+.btn-color{
+    background-color: blueviolet;
+    color: white;
+}
+.btn-color:hover{
+    background-color: #c095e4;
+}
+#cover{
+    background-color: rgba(33, 33, 33, 0.605);
+    display: none;
+}
+.tabs:hover{
+    background-color: rgb(196, 160, 228);
+    color: white;}
+#one{
+    background-color: #ffc8dd;
+}
+#two{
+    background-color: #e9edc9;
+}
+#three{
+    background-color: #fbf8cc;
+}
+#four{
+    background-color: #f1c0e8;
+}
+
